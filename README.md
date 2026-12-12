@@ -1,16 +1,9 @@
-## Welcome to My Page
+# Web Kit for GitHub Pages
 
-This repo contains files to my projects and course work. 
+This Jekyll website starter accompanied the University of Michigan Quant Lab workshop on building a personal website. It includes sample pages, navigation data, and the configuration used in the exercise.
 
-### Contact
+Start with the [Build Your Own Site workshop lesson](https://israeldi.github.io/quantlab/web_kit/). The lesson walks through creating a GitHub Pages site, updating your profile and navigation, and publishing changes. For current setup steps, see [Creating a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 
-Mail: email@umich.edu
+If you use this starter, replace the example name, contact details, and links in [site configuration](_config.yml) and the [sample About page](_pages/about.md). Edit the menu in [navigation data](_data/navigation.yml).
 
-Tel: (734) 555-5555
-
-### About me
-I am a First-Year Masters Student at the University of Michigan
-studying Quantitative Finance and Risk Management. 
-
-Here is a link to my [Resume/CV](https://www.google.com).
-
+The starter uses the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes) by Michael Rose and contributors. The [MIT license](LICENSE) includes the original copyright notice.
