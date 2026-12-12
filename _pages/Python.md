@@ -7,8 +7,8 @@ author_profile: true
 toc: true
 ---
 
-This page contains files to my projects and course work from STATS 506 (Fall 2018)
+These examples are from the University of Michigan’s STATS 506 course in Fall 2018. Replace them with your own projects when you use this starter.
 
 ### Projects and Coursework
-- [Monte Carlo Tutorial](https://www.google.com)
-- [Health Care Procedure Trends (HCPCS)](https://www.google.com)
+- [Monte Carlo portfolio simulation in R, MATLAB, and Python](https://israeldi.github.io/bookdown/_book/monte-carlo-simulation-of-stock-portfolio-in-r-matlab-and-python.html) by Feichen Shen, Israel Diego, and Shuoran Li.
+- [Medicare payments for heart ultrasound by state](https://israeldi.github.io/coursework/Stats506/Individual_Project/individual_project.html) by Israel Diego.
