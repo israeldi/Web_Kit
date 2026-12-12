@@ -2,6 +2,8 @@
 
 This Jekyll website starter accompanied the University of Michigan Quant Lab workshop on building a personal website. It includes sample pages, navigation data, and the configuration used in the exercise.
 
+[Use this template to start a GitHub Pages site](https://github.com/israeldi/Web_Kit/generate).
+
 Start with the [Build Your Own Site workshop lesson](https://israeldi.github.io/quantlab/web_kit/). The lesson walks through creating a GitHub Pages site, updating your profile and navigation, and publishing changes. For current setup steps, see [Creating a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
 
 If you use this starter, replace the example name, contact details, and links in [site configuration](_config.yml) and the [sample About page](_pages/about.md). Edit the menu in [navigation data](_data/navigation.yml).
